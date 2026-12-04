@@ -1,4 +1,5 @@
 import './style.css'
-import { gsapAnimations } from "./gsap.js"
+import { gsapAnimations } from "../gsap.js"
+
 
 gsapAnimations()
