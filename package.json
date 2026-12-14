@@ -13,10 +13,12 @@
   },
   "dependencies": {
     "@fontsource/archivo-black": "^5.3.0",
+    "@google/model-viewer": "^4.4.0",
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "gsap": "^3.15.1",
     "lucide": "^1.91.0",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "three": "^0.183.2"
   }
 }

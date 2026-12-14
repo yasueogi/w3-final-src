@@ -1,5 +1,6 @@
 import './style.css'
 import '@fontsource/archivo-black'
+import "@google/model-viewer"
 import { createIcons, Menu, Sun, Moon, Volume2, VolumeX } from 'lucide'
 import { gsapAnimations } from './gsap.js'
 

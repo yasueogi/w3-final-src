@@ -7,7 +7,7 @@
     <title>Accueil | Experiments</title>
   </head>
   <body>
-<header>
+<header class="relative z-50">
   <div class="navbar bg-base-100 shadow-sm">
     <div class="navbar-start">
       <div class="dropdown">
@@ -77,7 +77,7 @@
   sizes="100vw"
   width="1600"
   height="900"
-  alt="Salle de la galerie d'art du jeu Experiment à l'envers : poteaux et cordons au plafond, projecteurs au sol et sculptures de cristal"
+  alt="Salle de la galerie d'art du jeu Experiment"
   fetchpriority="high"
 />
   <div class="hero-overlay bg-neutral/75"></div>
@@ -126,52 +126,53 @@
 </section>
 
   <!-- Lancement -->
-  <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 md:py-20 lg:px-8">
-    <h2
-      class="font-display text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl"
+<section
+  id="lancement"
+  class="mx-auto max-w-6xl px-4 py-12 sm:px-6 md:py-20 lg:px-8"
+>
+  <h2
+    class="font-display text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl"
+  >
+    Lancement
+  </h2>
+  <div class="lancement-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
+
+  <div class="mt-8 grid gap-4 sm:gap-6 md:mt-10 md:grid-cols-2">
+    <div
+      class="lancement-card rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6"
     >
-      Lancement
-    </h2>
-    <div class="mt-3 h-1 w-16 rounded-full bg-primary"></div>
-
-    <div class="mt-8 grid gap-4 sm:gap-6 md:mt-10 md:grid-cols-2">
-      <div
-        class="rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6"
+      <h3
+        class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm"
       >
-<h3
-  class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm"
->
-  Date de sortie
-</h3>
-        <p class="mt-2 text-xl font-bold sm:text-2xl">8 décembre 2026</p>
-      </div>
-
-      <div
-        class="rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6"
-      >
-<h3
-  class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm"
->
-  Plateformes
-</h3>
-        <p class="mt-2 text-xl font-bold sm:text-2xl">PC (Windows) et Web</p>
-      </div>
+        Date de sortie
+      </h3>
+      <p class="mt-2 text-xl font-bold sm:text-2xl">8 décembre 2026</p>
     </div>
 
     <div
-      class="mt-6 flex justify-center rounded-2xl border border-base-content/10 bg-base-200 p-3 shadow-sm sm:p-4 md:mt-8 md:p-6"
+      class="lancement-card rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6"
     >
-      <iframe
-        frameborder="0"
-        src="https://itch.io/embed/5398964"
-        width="552"
-        height="167"
-        class="w-full max-w-[552px]"
+      <h3
+        class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm"
       >
-        <a href="https://yasueogi.itch.io/experiment">EXPERIMENT par yasueogi</a>
-      </iframe>
+        Plateformes
+      </h3>
+      <p class="mt-2 text-xl font-bold sm:text-2xl">PC (Windows) et Web</p>
     </div>
-  </section>
+  </div>
+
+  <div class="lancement-widget mt-8 flex justify-center md:mt-10">
+    <iframe
+      frameborder="0"
+      src="https://itch.io/embed/5398964"
+      width="552"
+      height="167"
+      class="w-full max-w-[552px] rounded-xl shadow-lg"
+    >
+      <a href="https://yasueogi.itch.io/experiment">EXPERIMENT par yasueogi</a>
+    </iframe>
+  </div>
+</section>
 </main>
 
     <footer class="footer footer-horizontal footer-center bg-primary text-primary-content p-10">
