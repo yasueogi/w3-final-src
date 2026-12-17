@@ -1,75 +1,65 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact | Experiments</title>
-  </head>
-  <body class="min-h-screen flex flex-col">
-<header>
-  <div class="navbar bg-base-100 shadow-sm">
-    <div class="navbar-start">
-      <div class="dropdown">
-        <div
-          tabindex="0"
-          role="button"
-          class="btn btn-ghost lg:hidden"
-          aria-label="Menu"
-        >
-          <i data-lucide="menu" class="h-5 w-5"></i>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Experiments</title>
+</head>
+
+<body class="min-h-screen flex flex-col">
+  <header>
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Menu">
+            <i data-lucide="menu" class="h-5 w-5"></i>
+          </div>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+            <li><a href="jeu.html">jeux</a></li>
+            <li><a href="index.html">accueil</a></li>
+            <li><a href="contact.html" class="menu-active">contact</a></li>
+          </ul>
         </div>
-        <ul
-          tabindex="-1"
-          class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
-        >
+        <a class="btn btn-ghost" href="index.html">
+          <img src="/src/assets/images/logo.svg" alt="Logo du jeu" class="h-8 w-8" />
+        </a>
+      </div>
+
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
           <li><a href="jeu.html">jeux</a></li>
           <li><a href="index.html">accueil</a></li>
           <li><a href="contact.html" class="menu-active">contact</a></li>
         </ul>
       </div>
-      <a class="btn btn-ghost" href="index.html">
-        <img
-          src="/src/assets/images/logo.svg"
-          alt="Logo du jeu"
-          class="h-8 w-8"
-        />
-      </a>
+
+      <div class="navbar-end">
+        <!-- Bouton thème -->
+        <label class="swap swap-rotate btn btn-ghost btn-circle" aria-label="Changer de thème">
+          <input type="checkbox" class="theme-controller" value="black" />
+          <i data-lucide="sun" class="swap-off h-6 w-6"></i>
+          <i data-lucide="moon" class="swap-on h-6 w-6"></i>
+        </label>
+
+        <!-- Bouton son -->
+        <label class="swap btn btn-ghost btn-circle" aria-label="Activer ou couper le son">
+          <input id="toggle-son" type="checkbox" />
+          <i data-lucide="volume-2" class="swap-on h-6 w-6"></i>
+          <i data-lucide="volume-x" class="swap-off h-6 w-6"></i>
+        </label>
+      </div>
     </div>
+  </header>
 
-    <div class="navbar-center hidden lg:flex">
-      <ul class="menu menu-horizontal px-1">
-        <li><a href="jeu.html">jeux</a></li>
-        <li><a href="index.html">accueil</a></li>
-        <li><a href="contact.html" class="menu-active">contact</a></li>
-      </ul>
+  <main class="flex flex-col items-center justify-center py-16 flex-1 gap-6">
+    <div class="w-full max-w-xl">
+      <h1 class="text-6xl mb-6">Contact</h1>
+      <p>
+        Une question ou un commentaire ? Écris-moi un message !
+      </p>
     </div>
-
-    <div class="navbar-end">
-      <!-- Bouton thème -->
-      <label class="swap swap-rotate btn btn-ghost btn-circle" aria-label="Changer de thème">
-        <input type="checkbox" class="theme-controller" value="black" />
-        <i data-lucide="sun" class="swap-off h-6 w-6"></i>
-        <i data-lucide="moon" class="swap-on h-6 w-6"></i>
-      </label>
-
-      <!-- Bouton son -->
-      <label class="swap btn btn-ghost btn-circle" aria-label="Activer ou couper le son">
-        <input id="toggle-son" type="checkbox" />
-        <i data-lucide="volume-2" class="swap-on h-6 w-6"></i>
-        <i data-lucide="volume-x" class="swap-off h-6 w-6"></i>
-      </label>
-    </div>
-  </div>
-</header>
-
-<main class="flex flex-col items-center justify-center py-16 flex-1 gap-6">
-<div class="w-full max-w-xl">
-    <h1 class="text-6xl mb-6">Contact</h1>
-    <p>
-      Une question ou un commentaire ? Écris-moi un message !
-    </p>
-  </div>
     <form id="formulaire-contact" class="flex flex-col gap-4 w-full max-w-xl">
 
       <label class="floating-label">
@@ -91,21 +81,20 @@
 
       <div id="retour-envoi" role="alert"></div>
     </form>
-</main>
+  </main>
 
-    <footer
-      class="footer footer-horizontal footer-center bg-primary text-primary-content p-10"
-    >
-      <aside>
-        <p class="font-bold">
-          Projet étudiant réalisé par Loïc.
-          <br />
-          Techniques d'intégration multimédia, Collège Montmorency.
-        </p>
-        <p>Non affilié aux titulaires des droits.</p>
-      </aside>
-    </footer>
+  <footer class="footer footer-horizontal footer-center bg-primary text-primary-content p-10">
+    <aside>
+      <p class="font-bold">
+        Projet étudiant réalisé par Loïc.
+        <br />
+        Techniques d'intégration multimédia, Collège Montmorency.
+      </p>
+      <p>Non affilié aux titulaires des droits.</p>
+    </aside>
+  </footer>
 
-    <script type="module" src="/src/main.js"></script>
-  </body>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>

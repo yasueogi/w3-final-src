@@ -1,333 +1,248 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jeu | Experiments</title>
-  </head>
-  <body>
-    <header class="relative z-50">
-      <div class="navbar bg-base-100 shadow-sm">
-        <div class="navbar-start">
-          <div class="dropdown">
-            <div
-              tabindex="0"
-              role="button"
-              class="btn btn-ghost lg:hidden"
-              aria-label="Menu"
-            >
-              <i data-lucide="menu" class="h-5 w-5"></i>
-            </div>
-            <ul
-              tabindex="-1"
-              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
-            >
-              <li><a href="jeu.html" class="menu-active">jeux</a></li>
-              <li><a href="index.html">accueil</a></li>
-              <li><a href="contact.html">contact</a></li>
-            </ul>
-          </div>
-          <a class="btn btn-ghost" href="index.html">
-            <img
-              src="/src/assets/images/logo.svg"
-              alt="Logo du jeu"
-              class="h-8 w-8"
-            />
-          </a>
-        </div>
 
-        <div class="navbar-center hidden lg:flex">
-          <ul class="menu menu-horizontal px-1">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeu | Experiments</title>
+</head>
+
+<body>
+  <header class="relative z-50">
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Menu">
+            <i data-lucide="menu" class="h-5 w-5"></i>
+          </div>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
             <li><a href="jeu.html" class="menu-active">jeux</a></li>
             <li><a href="index.html">accueil</a></li>
             <li><a href="contact.html">contact</a></li>
           </ul>
         </div>
-
-        <div class="navbar-end">
-          <!-- Bouton thème -->
-          <label
-            class="swap swap-rotate btn btn-ghost btn-circle"
-            aria-label="Changer de thème"
-          >
-            <input type="checkbox" class="theme-controller" value="black" />
-            <i data-lucide="sun" class="swap-off h-6 w-6"></i>
-            <i data-lucide="moon" class="swap-on h-6 w-6"></i>
-          </label>
-
-          <!-- Bouton son -->
-          <label
-            class="swap btn btn-ghost btn-circle"
-            aria-label="Activer ou couper le son"
-          >
-            <input id="toggle-son" type="checkbox" />
-            <i data-lucide="volume-2" class="swap-on h-6 w-6"></i>
-            <i data-lucide="volume-x" class="swap-off h-6 w-6"></i>
-          </label>
-        </div>
+        <a class="btn btn-ghost" href="index.html">
+          <img src="/src/assets/images/logo.svg" alt="Logo du jeu" class="h-8 w-8" />
+        </a>
       </div>
-    </header>
 
-    <main>
-<!-- Concept et univers -->
-<section
-  id="concept"
-  class="w-full px-4 py-12 sm:px-6 md:py-20 lg:px-12 xl:px-16"
->
-  <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-    <!-- Texte -->
-    <div>
-      <h1
-        class="font-display text-3xl tracking-tight uppercase sm:text-4xl md:text-5xl"
-      >
-        Le jeu
-      </h1>
-      <div class="concept-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="jeu.html" class="menu-active">jeux</a></li>
+          <li><a href="index.html">accueil</a></li>
+          <li><a href="contact.html">contact</a></li>
+        </ul>
+      </div>
 
-      <div
-        class="mt-8 space-y-4 text-base leading-relaxed sm:text-lg md:mt-10 xl:text-xl"
-      >
-        <p class="concept-text">
-          Experiment est un jeu d'énigmes et d'horreur psychologique, inspiré de
-          The Stanley Parable. Tu te réveilles dans un lieu étrange, sans savoir
-          qui tu es, où tu es, ni pourquoi tout le monde a disparu.
-        </p>
-        <p class="concept-text">
-          Tout se passe dans une galerie d'art déserte, où le temps semble
-          figé. À chaque boucle, le lieu change un peu et devient de moins en
-          moins cohérent.
-        </p>
+      <div class="navbar-end">
+        <!-- Bouton thème -->
+        <label class="swap swap-rotate btn btn-ghost btn-circle" aria-label="Changer de thème">
+          <input type="checkbox" class="theme-controller" value="black" />
+          <i data-lucide="sun" class="swap-off h-6 w-6"></i>
+          <i data-lucide="moon" class="swap-on h-6 w-6"></i>
+        </label>
+
+        <!-- Bouton son -->
+        <label class="swap btn btn-ghost btn-circle" aria-label="Activer ou couper le son">
+          <input id="toggle-son" type="checkbox" />
+          <i data-lucide="volume-2" class="swap-on h-6 w-6"></i>
+          <i data-lucide="volume-x" class="swap-off h-6 w-6"></i>
+        </label>
       </div>
     </div>
+  </header>
 
-    <!-- Image -->
-    <figure class="concept-img">
-      <img
-        src="/src/assets/images/hero-galerie-inverse-1024.webp"
-        srcset="
+  <main>
+    <!-- Concept et univers -->
+    <section id="concept" class="w-full px-4 py-12 sm:px-6 md:py-20 lg:px-12 xl:px-16">
+      <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+        <!-- Texte -->
+        <div>
+          <h1 class="font-display text-3xl tracking-tight uppercase sm:text-4xl md:text-5xl">
+            Le jeu
+          </h1>
+          <div class="concept-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
+
+          <div class="mt-8 space-y-4 text-base leading-relaxed sm:text-lg md:mt-10 xl:text-xl">
+            <p class="concept-text">
+              Experiment est un jeu d'énigmes et d'horreur psychologique, inspiré de
+              The Stanley Parable. Tu te réveilles dans un lieu étrange, sans savoir
+              qui tu es, où tu es, ni pourquoi tout le monde a disparu.
+            </p>
+            <p class="concept-text">
+              Tout se passe dans une galerie d'art déserte, où le temps semble
+              figé. À chaque boucle, le lieu change un peu et devient de moins en
+              moins cohérent.
+            </p>
+          </div>
+        </div>
+
+        <!-- Image -->
+        <figure class="concept-img">
+          <img src="/src/assets/images/hero-galerie-inverse-1024.webp" srcset="
           /src/assets/images/hero-galerie-inverse-640.webp   640w,
           /src/assets/images/hero-galerie-inverse-1024.webp 1024w,
           /src/assets/images/hero-galerie-inverse-1600.webp 1600w
-        "
-        sizes="(min-width: 1024px) 50vw, 100vw"
-        width="1024"
-        height="576"
-        loading="lazy"
-        alt="La galerie d'art du jeu à l'envers : poteaux au plafond, projecteurs au sol et cristaux"
-        class="w-full rounded-2xl shadow-lg"
-      />
-    </figure>
-  </div>
-</section>
+        " sizes="(min-width: 1024px) 50vw, 100vw" width="1024" height="576" loading="lazy"
+            alt="La galerie d'art du jeu à l'envers : poteaux au plafond, projecteurs au sol et cristaux"
+            class="w-full rounded-2xl shadow-lg" />
+        </figure>
+      </div>
+    </section>
 
-      <!-- Parcours du joueur -->
-      <section
-        id="parcours"
-        class="w-full px-4 py-12 sm:px-6 md:py-20 lg:px-12 xl:px-16"
-      >
-        <h2
-          class="font-display text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl"
-        >
-          Parcours du joueur
-        </h2>
-        <div class="parcours-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
+    <!-- Parcours du joueur -->
+    <section id="parcours" class="w-full px-4 py-12 sm:px-6 md:py-20 lg:px-12 xl:px-16">
+      <h2 class="font-display text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl">
+        Parcours du joueur
+      </h2>
+      <div class="parcours-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
 
-        <p class="mt-6 max-w-3xl text-base leading-relaxed sm:text-lg">
-          Le jeu se déroule en trois boucles. Chaque fois que tu es
-          réinitialisé, tu repars du début avec plus de connaissances.
-        </p>
+      <p class="mt-6 max-w-3xl text-base leading-relaxed sm:text-lg">
+        Le jeu se déroule en trois boucles. Chaque fois que tu es
+        réinitialisé, tu repars du début avec plus de connaissances.
+      </p>
 
-        <div class="mt-8 grid gap-4 sm:gap-6 md:mt-10 md:grid-cols-3">
-          <!-- Boucle 1 -->
-          <div class="parcours-card card bg-base-200 shadow-sm">
-            <figure>
-              <img
-                src="/src/assets/images/parcours-boucle1-800.webp"
-                srcset="
+      <div class="mt-8 grid gap-4 sm:gap-6 md:mt-10 md:grid-cols-3">
+        <!-- Boucle 1 -->
+        <div class="parcours-card card bg-base-200 shadow-sm">
+          <figure>
+            <img src="/src/assets/images/parcours-boucle1-800.webp" srcset="
                   /src/assets/images/parcours-boucle1-400.webp 400w,
                   /src/assets/images/parcours-boucle1-800.webp 800w
-                "
-                sizes="(min-width: 768px) 33vw, 100vw"
-                width="800"
-                height="450"
-                loading="lazy"
-                alt="La galerie d'art du jeu dans son état normal : banc, cordons rouges et sculptures de cristal"
-                class="aspect-video w-full object-cover"
-              />
-            </figure>
-            <div class="card-body">
-              <p
-                class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm"
-              >
-                Boucle 1
-              </p>
-              <h3 class="card-title text-xl sm:text-2xl">Découvrir</h3>
-              <p class="leading-relaxed">
-                Tu arrives sans rien savoir. Cette première boucle est censée te
-                sembler normale.
-              </p>
-            </div>
-          </div>
-
-          <!-- Boucle 2 -->
-          <div class="parcours-card card bg-base-200 shadow-sm">
-            <figure>
-              <img
-                src="/src/assets/images/parcours-boucle2-800.webp"
-                srcset="
-                  /src/assets/images/parcours-boucle2-400.webp 400w,
-                  /src/assets/images/parcours-boucle2-800.webp 800w
-                "
-                sizes="(min-width: 768px) 33vw, 100vw"
-                width="800"
-                height="450"
-                loading="lazy"
-                alt="La galerie d'art du jeu à l'envers : poteaux au plafond et projecteurs au sol"
-                class="aspect-video w-full object-cover"
-              />
-            </figure>
-            <div class="card-body">
-              <p
-                class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm"
-              >
-                Boucle 2
-              </p>
-              <h3 class="card-title text-xl sm:text-2xl">Réaliser</h3>
-              <p class="leading-relaxed">
-                Tu réalises que cet endroit n'est pas dans son état normal.
-              </p>
-            </div>
-          </div>
-
-          <!-- Boucle 3 -->
-          <div class="parcours-card card bg-base-200 shadow-sm">
-            <figure>
-              <img
-                src="/src/assets/images/parcours-boucle3-800.webp"
-                srcset="
-                  /src/assets/images/parcours-boucle3-400.webp 400w,
-                  /src/assets/images/parcours-boucle3-800.webp 800w
-                "
-                sizes="(min-width: 768px) 33vw, 100vw"
-                width="800"
-                height="450"
-                loading="lazy"
-                alt="La galerie d'art du jeu, plus sombre : projecteurs au plafond, cristaux et portes au fond de la salle"
-                class="aspect-video w-full object-cover"
-              />
-            </figure>
-            <div class="card-body">
-              <p
-                class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm"
-              >
-                Boucle 3
-              </p>
-              <h3 class="card-title text-xl sm:text-2xl">Aller au bout</h3>
-              <p class="leading-relaxed">
-                Tu franchis toutes les étapes et une pièce jusque-là
-                inaccessible s'ouvre enfin.
-              </p>
-            </div>
+                " sizes="(min-width: 768px) 33vw, 100vw" width="800" height="450" loading="lazy"
+              alt="La galerie d'art du jeu dans son état normal : banc, cordons rouges et sculptures de cristal"
+              class="aspect-video w-full object-cover" />
+          </figure>
+          <div class="card-body">
+            <p class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm">
+              Boucle 1
+            </p>
+            <h3 class="card-title text-xl sm:text-2xl">Découvrir</h3>
+            <p class="leading-relaxed">
+              Tu arrives sans rien savoir. Cette première boucle est censée te
+              sembler normale.
+            </p>
           </div>
         </div>
-      </section>
 
-      <!-- Contrôles -->
-<section
-  id="controles"
-  class="w-full px-4 py-12 sm:px-6 md:py-20 lg:px-12 xl:px-16"
->
-  <h2
-    class="font-display text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl"
-  >
-    Contrôles
-  </h2>
-  <div class="controles-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
+        <!-- Boucle 2 -->
+        <div class="parcours-card card bg-base-200 shadow-sm">
+          <figure>
+            <img src="/src/assets/images/parcours-boucle2-800.webp" srcset="
+                  /src/assets/images/parcours-boucle2-400.webp 400w,
+                  /src/assets/images/parcours-boucle2-800.webp 800w
+                " sizes="(min-width: 768px) 33vw, 100vw" width="800" height="450" loading="lazy"
+              alt="La galerie d'art du jeu à l'envers : poteaux au plafond et projecteurs au sol"
+              class="aspect-video w-full object-cover" />
+          </figure>
+          <div class="card-body">
+            <p class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm">
+              Boucle 2
+            </p>
+            <h3 class="card-title text-xl sm:text-2xl">Réaliser</h3>
+            <p class="leading-relaxed">
+              Tu réalises que cet endroit n'est pas dans son état normal.
+            </p>
+          </div>
+        </div>
 
-  <ul class="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-6 md:mt-10">
-    <li
-      class="controle-item flex flex-wrap items-center gap-4 rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6"
-    >
-      <span class="flex gap-1">
-        <kbd class="kbd kbd-lg">W</kbd>
-        <kbd class="kbd kbd-lg">A</kbd>
-        <kbd class="kbd kbd-lg">S</kbd>
-        <kbd class="kbd kbd-lg">D</kbd>
-      </span>
-      <span class="text-lg font-semibold">Se déplacer</span>
-    </li>
+        <!-- Boucle 3 -->
+        <div class="parcours-card card bg-base-200 shadow-sm">
+          <figure>
+            <img src="/src/assets/images/parcours-boucle3-800.webp" srcset="
+                  /src/assets/images/parcours-boucle3-400.webp 400w,
+                  /src/assets/images/parcours-boucle3-800.webp 800w
+                " sizes="(min-width: 768px) 33vw, 100vw" width="800" height="450" loading="lazy"
+              alt="La galerie d'art du jeu, plus sombre : projecteurs au plafond, cristaux et portes au fond de la salle"
+              class="aspect-video w-full object-cover" />
+          </figure>
+          <div class="card-body">
+            <p class="text-xs font-semibold tracking-widest text-base-content/80 uppercase sm:text-sm">
+              Boucle 3
+            </p>
+            <h3 class="card-title text-xl sm:text-2xl">Aller au bout</h3>
+            <p class="leading-relaxed">
+              Tu franchis toutes les étapes et une pièce jusque-là
+              inaccessible s'ouvre enfin.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <li
-      class="controle-item flex flex-wrap items-center gap-4 rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6"
-    >
-      <kbd class="kbd kbd-lg">Souris</kbd>
-      <span class="text-lg font-semibold">Regarder autour</span>
-    </li>
+    <!-- Contrôles -->
+    <section id="controles" class="w-full px-4 py-12 sm:px-6 md:py-20 lg:px-12 xl:px-16">
+      <h2 class="font-display text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl">
+        Contrôles
+      </h2>
+      <div class="controles-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
 
-    <li
-      class="controle-item flex flex-wrap items-center gap-4 rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6"
-    >
-      <kbd class="kbd kbd-lg">E</kbd>
-      <span class="text-lg font-semibold">Interagir</span>
-    </li>
+      <ul class="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-6 md:mt-10">
+        <li
+          class="controle-item flex flex-wrap items-center gap-4 rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6">
+          <span class="flex gap-1">
+            <kbd class="kbd kbd-lg">W</kbd>
+            <kbd class="kbd kbd-lg">A</kbd>
+            <kbd class="kbd kbd-lg">S</kbd>
+            <kbd class="kbd kbd-lg">D</kbd>
+          </span>
+          <span class="text-lg font-semibold">Se déplacer</span>
+        </li>
 
-    <li
-      class="controle-item flex flex-wrap items-center gap-4 rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6"
-    >
-      <kbd class="kbd kbd-lg">Échap</kbd>
-      <span class="text-lg font-semibold">Menu pause</span>
-    </li>
-  </ul>
-</section>
+        <li
+          class="controle-item flex flex-wrap items-center gap-4 rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6">
+          <kbd class="kbd kbd-lg">Souris</kbd>
+          <span class="text-lg font-semibold">Regarder autour</span>
+        </li>
 
-<!-- Objet de l'univers (model-viewer) -->
-<section
-  id="objet"
-  class="mx-auto flex w-full max-w-6xl flex-col items-center px-4 py-12 sm:px-6 md:py-20 lg:px-8"
->
-  <h2
-    class="font-display text-center text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl"
-  >
-    Object modéliser
-  </h2>
-  <div class="objet-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
+        <li
+          class="controle-item flex flex-wrap items-center gap-4 rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6">
+          <kbd class="kbd kbd-lg">E</kbd>
+          <span class="text-lg font-semibold">Interagir</span>
+        </li>
 
-  <div class="mt-8 flex w-full justify-center md:mt-10">
-    <model-viewer
-      id="vitrine"
-      src="./modeles/projecteur.glb"
-      loading="lazy"
-      camera-controls
-      auto-rotate
-      auto-rotate-delay="0"
-      rotation-per-second="30deg"
-      shadow-intensity="1"
-      class="objet-model h-80 w-full max-w-4xl rounded-2xl bg-base-200 shadow-lg sm:h-96 lg:h-[60vh]"
-      alt="Modèle 3D d'un projecteur"
-    ></model-viewer>
-  </div>
-</section>
-  </div>
-</section>
-  </div>
-</section>
+        <li
+          class="controle-item flex flex-wrap items-center gap-4 rounded-2xl border border-base-content/10 bg-base-200 p-5 shadow-sm md:p-6">
+          <kbd class="kbd kbd-lg">Échap</kbd>
+          <span class="text-lg font-semibold">Menu pause</span>
+        </li>
+      </ul>
+    </section>
 
-    </main>
+    <!-- Objet de l'univers (model-viewer) -->
+    <section id="objet" class="mx-auto flex w-full max-w-6xl flex-col items-center px-4 py-12 sm:px-6 md:py-20 lg:px-8">
+      <h2 class="font-display text-center text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl">
+        Object modéliser
+      </h2>
+      <div class="objet-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
 
-    <footer
-      class="footer footer-horizontal footer-center bg-primary text-primary-content p-10"
-    >
-      <aside>
-        <p class="font-bold">
-          Projet étudiant réalisé par Loïc.
-          <br />
-          Techniques d'intégration multimédia, Collège Montmorency.
-        </p>
-        <p>Non affilié aux titulaires des droits.</p>
-      </aside>
-    </footer>
+      <div class="mt-8 flex w-full justify-center md:mt-10">
+        <model-viewer id="vitrine" src="./modeles/projecteur.glb" loading="lazy" camera-controls auto-rotate
+          auto-rotate-delay="0" rotation-per-second="30deg" shadow-intensity="1"
+          class="objet-model h-80 w-full max-w-4xl rounded-2xl bg-base-200 shadow-lg sm:h-96 lg:h-[60vh]"
+          alt="Modèle 3D d'un projecteur"></model-viewer>
+      </div>
+    </section>
+    </div>
+    </section>
+    </div>
+    </section>
 
-    <script type="module" src="/src/main.js"></script>
-  </body>
+  </main>
+
+  <footer class="footer footer-horizontal footer-center bg-primary text-primary-content p-10">
+    <aside>
+      <p class="font-bold">
+        Projet étudiant réalisé par Loïc.
+        <br />
+        Techniques d'intégration multimédia, Collège Montmorency.
+      </p>
+      <p>Non affilié aux titulaires des droits.</p>
+    </aside>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
