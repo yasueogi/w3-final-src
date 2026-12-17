@@ -55,7 +55,7 @@
 
       <!-- Bouton son -->
       <label class="swap btn btn-ghost btn-circle" aria-label="Activer ou couper le son">
-        <input type="checkbox" />
+        <input id="toggle-son" type="checkbox" />
         <i data-lucide="volume-2" class="swap-on h-6 w-6"></i>
         <i data-lucide="volume-x" class="swap-off h-6 w-6"></i>
       </label>
@@ -173,6 +173,31 @@
     </iframe>
   </div>
 </section>
+<!-- Vidéo -->
+  <section
+    id="video"
+    class="mx-auto max-w-6xl px-4 py-12 sm:px-6 md:py-20 lg:px-8"
+  >
+    <h2
+      class="font-display text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl"
+    >
+      Aperçu
+    </h2>
+    <div class="mt-3 h-1 w-16 rounded-full bg-primary"></div>
+
+    <div class="mt-8 flex justify-center md:mt-10">
+      <video
+        src="./src/assets/videos/video.mp4"
+        poster="./apercu-poster.webp"
+        preload="metadata"
+        controls
+        playsinline
+        class="aspect-video w-full max-w-4xl rounded-2xl bg-base-200 shadow-lg"
+      >
+        Ton navigateur ne prend pas en charge la lecture vidéo HTML5.
+      </video>
+    </div>
+  </section>
 </main>
 
     <footer class="footer footer-horizontal footer-center bg-primary text-primary-content p-10">

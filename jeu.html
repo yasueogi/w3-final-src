@@ -61,7 +61,7 @@
             class="swap btn btn-ghost btn-circle"
             aria-label="Activer ou couper le son"
           >
-            <input type="checkbox" />
+            <input id="toggle-son" type="checkbox" />
             <i data-lucide="volume-2" class="swap-on h-6 w-6"></i>
             <i data-lucide="volume-x" class="swap-off h-6 w-6"></i>
           </label>
@@ -284,17 +284,16 @@
 <!-- Objet de l'univers (model-viewer) -->
 <section
   id="objet"
-  class="w-full px-4 py-12 sm:px-6 md:py-20 lg:px-12 xl:px-16"
+  class="mx-auto flex w-full max-w-6xl flex-col items-center px-4 py-12 sm:px-6 md:py-20 lg:px-8"
 >
   <h2
-    class="font-display text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl"
+    class="font-display text-center text-2xl tracking-tight uppercase sm:text-3xl md:text-4xl"
   >
     Object modéliser
   </h2>
   <div class="objet-line mt-3 h-1 w-16 rounded-full bg-primary"></div>
 
-  <div class="mt-8 grid items-center gap-8 md:mt-10 lg:grid-cols-2 lg:gap-16">
-
+  <div class="mt-8 flex w-full justify-center md:mt-10">
     <model-viewer
       id="vitrine"
       src="./modeles/projecteur.glb"
@@ -304,9 +303,13 @@
       auto-rotate-delay="0"
       rotation-per-second="30deg"
       shadow-intensity="1"
-      class="objet-model h-80 w-full rounded-2xl bg-base-200 shadow-lg sm:h-96 lg:h-[60vh]"
+      class="objet-model h-80 w-full max-w-4xl rounded-2xl bg-base-200 shadow-lg sm:h-96 lg:h-[60vh]"
       alt="Modèle 3D d'un projecteur"
     ></model-viewer>
+  </div>
+</section>
+  </div>
+</section>
   </div>
 </section>
 

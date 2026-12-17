@@ -26,4 +26,40 @@ if (toggle) {
   })
 }
 
+const audio = new Audio('./src/assets/audio/musique.mp3');
+audio.loop = true;
+audio.volume = 0.2;
+
+const toggleSon = document.getElementById('toggle-son');
+
+if (toggleSon) {
+  const sonActif = sessionStorage.getItem('sonActif') === 'true';
+  toggleSon.checked = sonActif;
+
+  if (sonActif) {
+    audio.play().catch(() => {
+      // Si le navigateur bloque l'autoplay au changement de page, on remet la case à off
+      toggleSon.checked = false;
+      sessionStorage.setItem('sonActif', 'false');
+    });
+  }
+
+  toggleSon.addEventListener('change', async () => {
+    if (toggleSon.checked) {
+      try {
+        await audio.play();
+        sessionStorage.setItem('sonActif', 'true');
+      } catch (err) {
+        console.error('Lecture audio bloquée :', err);
+        toggleSon.checked = false;
+        sessionStorage.setItem('sonActif', 'false');
+      }
+    } else {
+      audio.pause();
+      sessionStorage.setItem('sonActif', 'false');
+    }
+  });
+}
+
+
 gsapAnimations()
